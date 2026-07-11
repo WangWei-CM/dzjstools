@@ -1,0 +1,22 @@
+# Visual Studio / MSBuild 生成产物
+.vs/
+bin/
+build/
+out/
+x64/
+x86/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+
+# 本工具运行时可能产生的人工记录
+*.dmp
